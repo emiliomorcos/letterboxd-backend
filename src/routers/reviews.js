@@ -1,15 +1,27 @@
-// import { Router } from "express";
+import { Router } from "express";
+import {
+	getUserReviews,
+	getMovieReviews,
+	addReview,
+	delReview,
+	updateReview,
+} from "../controllers/reviews.js";
+import { verificarToken } from "../middleware.js";
 
-// const router = Router();
+const router = Router();
 
-// router.get("/:id");
+// Reviews de un usuario
+router.get("/user/:id", getUserReviews);
 
-// router.get("/all_reviews");
+// Reviews de una película
+router.get("/movie/:id", getMovieReviews);
 
-// router.post("/");
+router.post("/", verificarToken, addReview);
 
-// router.put("/:id");
+// ID del review, con token
+router.put("/:id", verificarToken, updateReview);
 
-// router.delete("/:id");
+// ID del review, con token
+router.put("/delete/:id", verificarToken, delReview);
 
-// export default router;
+export default router;

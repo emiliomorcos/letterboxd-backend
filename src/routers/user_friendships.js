@@ -1,12 +1,14 @@
-// import { Router } from "express";
+import { Router } from "express";
 
-// const router = Router();
+const router = Router();
 
-// router.get("/");
+router.get("/");
 
-// router.post("/");
+router.post("/");
 
-// // id del usuario que ya no quieres que sea tu amigo
-// router.delete("/:id");
+// AGREGAR GET DE RESEÑAS DE TODOS TUS FOLLOWS
 
-// export default router;
+// id del usuario que ya no quieres que sea tu amigo
+router.delete("/:id");
+
+export default router;

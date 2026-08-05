@@ -2,7 +2,7 @@ import express from "express";
 import cors from "cors";
 import authRouter from "./routers/auth.js";
 import favoriteRouter from "./routers/favorite_movies.js";
-// import reviewsRouter from "./routers/reviews.js";
+import reviewsRouter from "./routers/reviews.js";
 // import friendRouter from "./routers/user_friendships.js";
 // import watchlistRouter from "./routers/watchlist.js";
 
@@ -23,7 +23,7 @@ app.use("/auth", authRouter);
 
 app.use("/favorites", favoriteRouter);
 
-// app.use("/reviews", reviewsRouter);
+app.use("/reviews", reviewsRouter);
 
 // app.use("/friends", friendRouter);
 
